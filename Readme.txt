@@ -13,12 +13,14 @@ The project examines changes in AQI and major air pollutants before, during, and
 - Present findings through an interactive Power BI dashboard.
 
 ## Tools & Technologies
-- Python
-- Pandas
-- Matplotlib
-- Power BI
-- DAX
-- CSV Dataset
+- **Excel:** Data inspection and initial data analysis.
+- **MySQL / SQL:** Database creation, data storage and analytical queries.
+- **Python:** Data cleaning, exploratory data analysis and visualisation.
+- **Pandas:** Data manipulation and processing.
+- **Power BI:** Interactive dashboards and reporting.
+- **DAX:** KPI calculations and analytical measures.
+- **Git & GitHub:** Version control and project publishing.
+- **AI Tools:** Assistance with analysis and documentation.
 
 ## Dataset
 - Source: Tamil Nadu Pollution Control Board (TNPCB), Deepavali Festival 2025 report.
