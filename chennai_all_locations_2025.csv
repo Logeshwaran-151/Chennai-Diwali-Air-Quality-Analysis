@@ -1,0 +1,106 @@
+Date,Location,SO2,NO2,PM10,PM2_5,AQI,AQI_Remarks
+2025-10-13,Besant Nagar,8,16,52,18,52,Satisfactory
+2025-10-14,Besant Nagar,9,18,54,18,54,Satisfactory
+2025-10-15,Besant Nagar,6,14,48,14,48,Good
+2025-10-16,Besant Nagar,8,16,44,13,44,Good
+2025-10-17,Besant Nagar,10,18,56,20,56,Satisfactory
+2025-10-18,Besant Nagar,14,22,64,25,64,Satisfactory
+2025-10-19,Besant Nagar,17,30,90,38,90,Satisfactory
+2025-10-20,Besant Nagar,20,31,154,87,190,Moderate
+2025-10-21,Besant Nagar,12,20,66,23,66,Satisfactory
+2025-10-22,Besant Nagar,10,19,57,18,57,Satisfactory
+2025-10-23,Besant Nagar,8,17,55,16,55,Satisfactory
+2025-10-24,Besant Nagar,6,18,52,18,52,Satisfactory
+2025-10-25,Besant Nagar,11,19,56,20,56,Satisfactory
+2025-10-26,Besant Nagar,9,17,52,19,52,Satisfactory
+2025-10-27,Besant Nagar,7,15,48,15,48,Good
+2025-10-13 00:00:00,T. Nagar,10,24,72,28,72,Satisfactory
+2025-10-14 00:00:00,T. Nagar,11,25,65,24,65,Satisfactory
+2025-10-15 00:00:00,T. Nagar,13,23,70,28,70,Satisfactory
+2025-10-16 00:00:00,T. Nagar,9,20,68,18,68,Satisfactory
+2025-10-17 00:00:00,T. Nagar,12,21,74,25,74,Satisfactory
+2025-10-18 00:00:00,T. Nagar,15,25,80,30,80,Satisfactory
+2025-10-19 00:00:00,T. Nagar,15,28,88,36,88,Satisfactory
+2025-10-20 00:00:00,T. Nagar,23,34,236,112,273,Poor
+2025-10-21 00:00:00,T. Nagar,13,23,73,22,73,Satisfactory
+2025-10-22 00:00:00,T. Nagar,12,21,70,20,70,Satisfactory
+2025-10-23 00:00:00,T. Nagar,9,19,68,22,68,Satisfactory
+2025-10-24 00:00:00,T. Nagar,12,20,65,20,65,Satisfactory
+2025-10-25 00:00:00,T. Nagar,13,22,66,23,66,Satisfactory
+2025-10-26 00:00:00,T. Nagar,11,19,64,21,64,Satisfactory
+2025-10-27 00:00:00,T. Nagar,6,12,56,19,56,Satisfactory
+2025-10-13 00:00:00,Nungambakkam,11,17,62,23,62,Satisfactory
+2025-10-14 00:00:00,Nungambakkam,10,21,59,21,59,Satisfactory
+2025-10-15 00:00:00,Nungambakkam,12,22,64,23,64,Satisfactory
+2025-10-16 00:00:00,Nungambakkam,8,18,56,16,56,Satisfactory
+2025-10-17 00:00:00,Nungambakkam,11,19,58,19,58,Satisfactory
+2025-10-18 00:00:00,Nungambakkam,16,28,69,25,69,Satisfactory
+2025-10-19 00:00:00,Nungambakkam,12,22,85,30,85,Satisfactory
+2025-10-20 00:00:00,Nungambakkam,26,38,282,154,326,Very Poor
+2025-10-21 00:00:00,Nungambakkam,14,22,72,25,72,Satisfactory
+2025-10-22 00:00:00,Nungambakkam,11,20,62,15,62,Satisfactory
+2025-10-23 00:00:00,Nungambakkam,10,16,66,18,66,Satisfactory
+2025-10-24 00:00:00,Nungambakkam,10,19,62,18,62,Satisfactory
+2025-10-25 00:00:00,Nungambakkam,10,17,63,20,63,Satisfactory
+2025-10-26 00:00:00,Nungambakkam,8,16,62,18,62,Satisfactory
+2025-10-27 00:00:00,Nungambakkam,9,18,54,16,54,Satisfactory
+2025-10-13 00:00:00,Triplicane,9,14,56,21,56,Satisfactory
+2025-10-14 00:00:00,Triplicane,11,16,54,19,54,Satisfactory
+2025-10-15 00:00:00,Triplicane,9,20,56,22,56,Satisfactory
+2025-10-16 00:00:00,Triplicane,7,15,54,17,54,Satisfactory
+2025-10-17 00:00:00,Triplicane,13,20,60,20,60,Satisfactory
+2025-10-18 00:00:00,Triplicane,10,19,71,23,71,Satisfactory
+2025-10-19 00:00:00,Triplicane,19,32,96,40,96,Satisfactory
+2025-10-20 00:00:00,Triplicane,20,36,214,98,227,Poor
+2025-10-21 00:00:00,Triplicane,13,21,68,24,68,Satisfactory
+2025-10-22 00:00:00,Triplicane,8,17,58,16,58,Satisfactory
+2025-10-23 00:00:00,Triplicane,9,15,60,17,60,Satisfactory
+2025-10-24 00:00:00,Triplicane,7,18,54,16,54,Satisfactory
+2025-10-25 00:00:00,Triplicane,9,20,57,19,57,Satisfactory
+2025-10-26 00:00:00,Triplicane,8,15,53,18,53,Satisfactory
+2025-10-27 00:00:00,Triplicane,7,16,46,14,46,Good
+2025-10-13 00:00:00,Sowcarpet,13,26,64,22,64,Satisfactory
+2025-10-14 00:00:00,Sowcarpet,8,25,58,23,58,Satisfactory
+2025-10-15 00:00:00,Sowcarpet,10,25,60,25,60,Satisfactory
+2025-10-16 00:00:00,Sowcarpet,10,17,58,20,58,Satisfactory
+2025-10-17 00:00:00,Sowcarpet,14,23,68,22,68,Satisfactory
+2025-10-18 00:00:00,Sowcarpet,17,26,84,30,84,Satisfactory
+2025-10-19 00:00:00,Sowcarpet,22,36,108,44,105,Moderate
+2025-10-20 00:00:00,Sowcarpet,22,33,267,108,260,Poor
+2025-10-21 00:00:00,Sowcarpet,15,24,75,26,75,Satisfactory
+2025-10-22 00:00:00,Sowcarpet,9,16,65,17,65,Satisfactory
+2025-10-23 00:00:00,Sowcarpet,11,17,62,19,62,Satisfactory
+2025-10-24 00:00:00,Sowcarpet,9,21,58,19,58,Satisfactory
+2025-10-25 00:00:00,Sowcarpet,7,18,59,21,59,Satisfactory
+2025-10-26 00:00:00,Sowcarpet,6,18,60,20,60,Satisfactory
+2025-10-27 00:00:00,Sowcarpet,10,21,58,18,58,Satisfactory
+2025-10-13 00:00:00,Valasaravakkam,15,24,66,22,66,Satisfactory
+2025-10-14 00:00:00,Valasaravakkam,12,20,67,22,67,Satisfactory
+2025-10-15 00:00:00,Valasaravakkam,14,27,72,29,72,Satisfactory
+2025-10-16 00:00:00,Valasaravakkam,13,24,68,22,68,Satisfactory
+2025-10-17 00:00:00,Valasaravakkam,12,22,72,23,72,Satisfactory
+2025-10-18 00:00:00,Valasaravakkam,18,27,88,28,88,Satisfactory
+2025-10-19 00:00:00,Valasaravakkam,24,38,114,46,109,Moderate
+2025-10-20 00:00:00,Valasaravakkam,30,40,323,162,332,Very Poor
+2025-10-21 00:00:00,Valasaravakkam,11,20,70,22,70,Satisfactory
+2025-10-22 00:00:00,Valasaravakkam,10,17,68,19,68,Satisfactory
+2025-10-23 00:00:00,Valasaravakkam,12,19,65,21,65,Satisfactory
+2025-10-24 00:00:00,Valasaravakkam,11,23,63,21,63,Satisfactory
+2025-10-25 00:00:00,Valasaravakkam,12,19,67,20,67,Satisfactory
+2025-10-26 00:00:00,Valasaravakkam,10,20,64,22,64,Satisfactory
+2025-10-27 00:00:00,Valasaravakkam,8,19,59,20,59,Satisfactory
+2025-10-13 00:00:00,Tiruvottiyur,11,19,54,18,54,Satisfactory
+2025-10-14 00:00:00,Tiruvottiyur,10,22,52,20,52,Satisfactory
+2025-10-15 00:00:00,Tiruvottiyur,12,25,56,23,56,Satisfactory
+2025-10-16 00:00:00,Tiruvottiyur,11,19,45,15,45,Good
+2025-10-17 00:00:00,Tiruvottiyur,9,17,54,19,54,Satisfactory
+2025-10-18 00:00:00,Tiruvottiyur,16,28,67,28,67,Satisfactory
+2025-10-19 00:00:00,Tiruvottiyur,19,30,98,41,98,Satisfactory
+2025-10-20 00:00:00,Tiruvottiyur,18,29,158,92,207,Satisfactory
+2025-10-21 00:00:00,Tiruvottiyur,10,18,63,19,63,Poor
+2025-10-22 00:00:00,Tiruvottiyur,11,19,62,18,62,Satisfactory
+2025-10-23 00:00:00,Tiruvottiyur,10,18,58,18,58,Satisfactory
+2025-10-24 00:00:00,Tiruvottiyur,8,17,55,17,55,Satisfactory
+2025-10-25 00:00:00,Tiruvottiyur,11,21,53,19,53,Satisfactory
+2025-10-26 00:00:00,Tiruvottiyur,9,15,56,17,56,Satisfactory
+2025-10-27 00:00:00,Tiruvottiyur,5,14,44,13,44,Good
